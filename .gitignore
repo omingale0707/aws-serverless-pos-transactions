@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+*.sqlite3
+.venv
+
+# Lambda build and zip files
+*.zip
+build_*/
+
+# AWS credentials and config
+.aws/
+*.pem
+
+# VS Code
+.vscode/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+
+# Logs
+*.log
+
+# Mac/Linux system files
+.DS_Store
+Thumbs.db
